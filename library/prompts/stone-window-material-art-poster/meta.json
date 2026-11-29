@@ -1,0 +1,23 @@
+{
+  "title": "石头窗子｜东方材料美学艺术海报",
+  "description": "以岩石雕刻的窗洞、厚重石材肌理与负空间构成冷峻克制的东亚博物馆策展海报。",
+  "category": "海报类",
+  "tags": [
+    "生图类",
+    "东方美学",
+    "艺术海报",
+    "博物馆策展",
+    "岩石",
+    "石雕",
+    "材料美学",
+    "负空间",
+    "极简主义"
+  ],
+  "model": "GPT 图像生成",
+  "updated_at": "2026-11-30",
+  "cover": "images/cover.webp",
+  "images": [
+    "images/cover.webp"
+  ],
+  "related_skills": []
+}
